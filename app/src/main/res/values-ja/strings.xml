@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">カレンダー</string>
+    <string name="bugun">今日</string>
+    <string name="secili_tarih">選択した日付</string>
+    <string name="oyla">アプリを評価</string>
+    <string name="market">その他のアプリ</string>
+    <string name="cikis">終了</string>
+    <string name="onceki_ay">前月</string>
+    <string name="sonraki_ay">翌月</string>
+    <string name="play_store_id">dogusumit</string>
+</resources>

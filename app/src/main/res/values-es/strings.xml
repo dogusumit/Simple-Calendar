@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendario</string>
+    <string name="bugun">Hoy</string>
+    <string name="secili_tarih">Fecha seleccionada</string>
+    <string name="oyla">Calificar aplicación</string>
+    <string name="market">Mis otras aplicaciones</string>
+    <string name="cikis">Salir</string>
+    <string name="onceki_ay">Mes anterior</string>
+    <string name="sonraki_ay">Mes siguiente</string>
+    <string name="play_store_id">dogusumit</string>
+</resources>

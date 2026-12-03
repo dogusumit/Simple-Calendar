@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Takvim</string>
+    <string name="bugun">Bugün</string>
+    <string name="secili_tarih">Seçili Tarih</string>
+    <string name="oyla">Uygulamayı Oyla</string>
+    <string name="market">Diğer Uygulamalarım</string>
+    <string name="cikis">Çıkış</string>
+    <string name="onceki_ay">Önceki Ay</string>
+    <string name="sonraki_ay">Sonraki Ay</string>
+    <string name="play_store_id">dogusumit</string>
+</resources>

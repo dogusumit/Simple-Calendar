@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">कैलेंडर</string>
+    <string name="bugun">आज</string>
+    <string name="secili_tarih">चयनित तिथि</string>
+    <string name="oyla">ऐप को रेट करें</string>
+    <string name="market">मेरे अन्य ऐप्स</string>
+    <string name="cikis">बाहर निकलें</string>
+    <string name="onceki_ay">पिछला महीना</string>
+    <string name="sonraki_ay">अगला महीना</string>
+    <string name="play_store_id">dogusumit</string>
+</resources>

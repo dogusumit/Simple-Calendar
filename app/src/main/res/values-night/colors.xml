@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Primary Palette (Dark) -->
+    <color name="colorPrimary">#3B82F6</color>
+    <color name="colorPrimaryDark">#0F172A</color>
+    <color name="colorAccent">#14B8A6</color>
+
+    <!-- Material Colors for Dark Theme -->
+    <color name="backgroundColor">#0F172A</color>
+    <color name="surfaceColor">#1E293B</color>
+    <color name="cardBackgroundColor">#1E293B</color>
+    <color name="cardStrokeColor">#334155</color>
+
+    <color name="textPrimary">#F8FAFC</color>
+    <color name="textSecondary">#94A3B8</color>
+    <color name="textAccent">#60A5FA</color>
+
+    <!-- Weekend Color (Saturday & Sunday) -->
+    <color name="colorWeekend">#F87171</color>
+    <color name="colorOtherMonthText">#475569</color>
+
+    <color name="toolbarTitleColor">#F8FAFC</color>
+    <color name="dividerColor">#334155</color>
+</resources>

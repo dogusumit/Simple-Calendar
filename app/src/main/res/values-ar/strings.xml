@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">التقويم</string>
+    <string name="bugun">اليوم</string>
+    <string name="secili_tarih">التاريخ المحدد</string>
+    <string name="oyla">تقييم التطبيق</string>
+    <string name="market">تطبيقاتي الأخرى</string>
+    <string name="cikis">خروج</string>
+    <string name="onceki_ay">الشهر السابق</string>
+    <string name="sonraki_ay">الشهر التالي</string>
+    <string name="play_store_id">dogusumit</string>
+</resources>
