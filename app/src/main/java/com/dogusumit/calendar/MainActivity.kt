@@ -6,10 +6,16 @@ import android.net.Uri
 import android.os.Bundle
 import android.view.Menu
 import android.view.MenuItem
+import android.view.ViewGroup
 import android.widget.NumberPicker
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updateLayoutParams
+import androidx.core.view.updatePadding
 import com.dogusumit.calendar.databinding.ActivityMainBinding
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import java.text.DateFormatSymbols
@@ -32,6 +38,7 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        setupSystemBarInsets()
         setSupportActionBar(binding.toolbar)
 
         setupWeekdayHeaders()
@@ -53,6 +60,37 @@ class MainActivity : AppCompatActivity() {
 
         binding.fabToday.setOnClickListener {
             selectToday()
+        }
+    }
+
+    private fun setupSystemBarInsets() {
+        WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightStatusBars = false
+
+        val fabLp = binding.fabToday.layoutParams as ViewGroup.MarginLayoutParams
+        val fabBaseLeftMargin = fabLp.leftMargin
+        val fabBaseRightMargin = fabLp.rightMargin
+        val fabBaseBottomMargin = fabLp.bottomMargin
+
+        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { _, windowInsets ->
+            val bars = windowInsets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout()
+            )
+            binding.appBarLayout.updatePadding(
+                left = bars.left,
+                top = bars.top,
+                right = bars.right
+            )
+            binding.nestedScrollView.updatePadding(
+                left = bars.left,
+                right = bars.right,
+                bottom = bars.bottom
+            )
+            binding.fabToday.updateLayoutParams<ViewGroup.MarginLayoutParams> {
+                leftMargin = fabBaseLeftMargin + bars.left
+                rightMargin = fabBaseRightMargin + bars.right
+                bottomMargin = fabBaseBottomMargin + bars.bottom
+            }
+            WindowInsetsCompat.CONSUMED
         }
     }
 

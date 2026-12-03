@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">달력만</string>
+    <string name="bugun">오늘</string>
+    <string name="secili_tarih">선택된 날짜</string>
+    <string name="oyla">앱 평가하기</string>
+    <string name="market">다른 앱 보기</string>
+    <string name="cikis">종료</string>
+    <string name="onceki_ay">이전 달</string>
+    <string name="sonraki_ay">다음 달</string>
+    <string name="play_store_id">dogusumit</string>
+</resources>

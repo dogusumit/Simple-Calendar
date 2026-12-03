@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">日历</string>
+    <string name="app_name">仅日历</string>
     <string name="bugun">今天</string>
     <string name="secili_tarih">选定日期</string>
     <string name="oyla">评价应用</string>

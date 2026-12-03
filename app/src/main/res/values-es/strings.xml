@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Calendario</string>
+    <string name="app_name">Solo Calendario</string>
     <string name="bugun">Hoy</string>
     <string name="secili_tarih">Fecha seleccionada</string>
     <string name="oyla">Calificar aplicación</string>

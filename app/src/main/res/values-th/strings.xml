@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ปฏิทินเท่านั้น</string>
+    <string name="bugun">วันนี้</string>
+    <string name="secili_tarih">วันที่เลือก</string>
+    <string name="oyla">ให้คะแนนแอป</string>
+    <string name="market">แอปอื่นๆ ของฉัน</string>
+    <string name="cikis">ออก</string>
+    <string name="onceki_ay">เดือนที่แล้ว</string>
+    <string name="sonraki_ay">เดือนหน้า</string>
+    <string name="play_store_id">dogusumit</string>
+</resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">カレンダー</string>
+    <string name="app_name">カレンダーのみ</string>
     <string name="bugun">今日</string>
     <string name="secili_tarih">選択した日付</string>
     <string name="oyla">アプリを評価</string>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hanya Kalender</string>
+    <string name="bugun">Hari Ini</string>
+    <string name="secili_tarih">Tanggal Terpilih</string>
+    <string name="oyla">Beri Nilai Aplikasi</string>
+    <string name="market">Aplikasi Saya Lainnya</string>
+    <string name="cikis">Keluar</string>
+    <string name="onceki_ay">Bulan Sebelumnya</string>
+    <string name="sonraki_ay">Bulan Berikutnya</string>
+    <string name="play_store_id">dogusumit</string>
+</resources>

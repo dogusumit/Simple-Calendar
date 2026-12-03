@@ -1,0 +1,79 @@
+<en-US>
+- Performance improvements and bug fixes.
+- Enhanced stability and smoother navigation.
+</en-US>
+
+<de-DE>
+- Leistungsverbesserungen und Fehlerbehebungen.
+- Verbesserte Stabilität und flüssigere Navigation.
+</de-DE>
+
+<es-419>
+- Mejoras de rendimiento y corrección de errores.
+- Mayor estabilidad y navegación más fluida.
+</es-419>
+
+<es-ES>
+- Mejoras de rendimiento y corrección de errores.
+- Mayor estabilidad y navegación más fluida.
+</es-ES>
+
+<fr-FR>
+- Améliorations des performances et corrections de bugs.
+- Stabilité accrue et navigation plus fluide.
+</fr-FR>
+
+<id>
+- Peningkatan performa dan perbaikan bug.
+- Stabilitas yang ditingkatkan dan navigasi yang lebih lancar.
+</id>
+
+<it-IT>
+- Miglioramenti delle prestazioni e correzione di bug.
+- Maggiore stabilità e navigazione più fluida.
+</it-IT>
+
+<ja-JP>
+- パフォーマンスの向上とバグの修正。
+- 安定性の向上とスムーズな操作性。
+</ja-JP>
+
+<ko-KR>
+- 성능 향상 및 버그 수정.
+- 안정성 개선 및 더 부드러운 탐색.
+</ko-KR>
+
+<pt-BR>
+- Melhorias de desempenho e correções de bugs.
+- Estabilidade aprimorada e navigation mais fluida.
+</pt-BR>
+
+<th>
+- การปรับปรุงประสิทธิภาพและการแก้ไขข้อผิดพลาด
+- เสถียรภาพที่ดีขึ้นและการนำทางที่ราบรื่นยิ่งขึ้น
+</th>
+
+<tr-TR>
+- Performans iyileştirmeleri ve hata düzeltmeleri.
+- Geliştirilmiş kararlılık ve daha akıcı gezinme.
+</tr-TR>
+
+<zh-CN>
+- 性能改进和错误修复。
+- 增强的稳定性与更流畅的导航。
+</zh-CN>
+
+<ar>
+- تحسينات في الأداء وإصلاح الأخطاء.
+- استقرار محسّن وتنقل أكثر سلاسة.
+</ar>
+
+<hi>
+- प्रदर्शन में सुधार और बग फ़िक्स।
+- बेहतर स्थिरता और अधिक सहज नेविगेशन।
+</hi>
+
+<ru>
+- Повышение производительности и исправление ошибок.
+- Улучшенная стабильность и более плавная навигация.
+</ru>
